@@ -1,0 +1,10 @@
+= NtmOS
+:sectnum:
+:toc:
+
+NtmOS is a very mini OS, it's design to run as the 32bit protect mode on x86 CPUs.
+
+Currently it includes:
+. A boot sector
+. A 2nd bootloader file
+. A workable OS kernel.
